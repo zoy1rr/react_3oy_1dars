@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+}
+
+nav ul li {
+  margin-right: 20px;
+}
+
+li a {
+  text-decoration: none;
+  font-size: 20px;
+  color: rgb(42, 42, 42);
+}
+
+.btns {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+button {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: black;
+  color: aliceblue;
+  font-size: 15px;
+}
+
+select {
+  padding: 10px 30px;
+  font-size: 15px;
+  border: none;
+  border-radius: 10px;
+}
+
+body {
+  background: rgba(196, 181, 165, 1);
+
+}
+
+option {
+  font-size: 15px;
+  background-color: rgb(107, 76, 76);
+  color: aliceblue;
+}
+
+.box {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 0;
+  align-items: center;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 300px;
+}
+
+h1 {
+  font-family: Poppins;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 155%;
+  letter-spacing: 0%;
+
+}
+
+p {
+  font-family: Poppins;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 200%;
+  letter-spacing: 0%;
+
+}
+
+.btn {
+  width: 250px;
+  border-radius: 15px;
+  background-color: rgb(199, 119, 0);
+}
+
+body.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+body.dark-mode .btns select,
+body.dark-mode button {
+  background-color: white;
+  color: black;
+}
+
+body.dark-mode .btn {
+  background-color: orange;
+  color: black;
+}
+
+body.dark-mode li a {
+  color: lightgray;
+}
+
+
+@media (max-width: 700px) {
+  header {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  header h1 {
+    font-size: 20px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .btns {
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+  }
+
+  .btns select,
+  .btns button {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .box {
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 30px;
+  }
+
+  .card h1 {
+    font-size: 22px;
+  }
+
+  .card p {
+    font-size: 14px;
+  }
+
+  .card .btn {
+    font-size: 14px;
+    padding: 8px 14px;
+    width: 100%;
+    text-align: center;
+  }
+
+  h1,
+  p {
+    text-align: center;
+  }
+
+  .card2 img {
+    max-width: 90%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+  }
+}
